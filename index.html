@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wage Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Wage Calculator</h2>
+        <div class="select-container">
+            <select id="month">
+                <option value="">Select Month</option>
+                <option value="1">January</option>
+                <option value="2">February</option>
+                <option value="3">March</option>
+                <option value="4">April</option>
+                <option value="5">May</option>
+                <option value="6">June</option>
+                <option value="7">July</option>
+                <option value="8">August</option>
+                <option value="9">September</option>
+                <option value="10">October</option>
+                <option value="11">November</option>
+                <option value="12">December</option>
+            </select>
+
+            <select id="year">
+                <option value="">Select Year</option>
+                <script>
+                    const currentYear = new Date().getFullYear();
+                    for (let i = currentYear; i >= currentYear - 5; i--) {
+                        document.write(`<option value="${i}">${i}</option>`);
+                    }
+                </script>
+            </select>
+
+            <select id="wageType">
+                <option value="1">Select Type</option>
+                <option value="daily">Daily</option>
+                <option value="monthly">Monthly</option>
+            </select>
+        </div>
+        <div>
+            <input type="checkbox" style="margin-left: 12px;" onchange="togglebtn()" id="checkboxes">
+            <span>Calculate OT</span>
+        </div>
+        <label>Wage Rate:</label>
+        <input class="inData" type="number" id="wage" min="285">
+
+        <label>Total Working Days:</label>
+        <input class="inData" type="number" id="days" min="1" max="31">
+
+        <label class="OT" id="labelOT">Total OT Days:</label>
+        <input class="inData OT" type="number" id="overtime" min="0.5" max="10">
+
+        <button onclick="calculate()" id="spans">Calculate</button>
+
+        <div class="table-wrapper">
+            <table id="resultTable">
+                <tr>
+                    <th>PF Days</th>
+                    <th>Extra Days</th>
+                    <th>PF Amount</th>
+                    <th>Extra Amount</th>
+                    <th>Salary Amount</th>
+                    <th>Total Amount</th>
+                    <th>Grand Total</th>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,162 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    user-select: none;
+}
+
+.OT {
+    display: none;
+}
+/* Body Styling */
+body {
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 5px;
+}
+
+/* Container */
+.select-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 10px;
+}
+.container {
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Inputs */
+.inData {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.inData :focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #43a047;
+}
+
+/* Table */
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Table Header */
+th {
+    background: #4CAF50;
+    color: white;
+    font-weight: 500;
+}
+
+/* Mobile Scroll Fix for Table */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+/* Responsive Adjustments */
+@media (min-width: 480px) {
+    .container {
+        width: 90%;
+        padding: 5px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    .inData, button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+select {
+    width: 30%;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    
+    font-size: 14px;
+    color: #333;
+    
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    
+    background-color: #fff;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+/* Hover Effect */
+select:hover {
+    border-color: #4facfe;
+}
+
+/* Focus Effect */
+select:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 6px rgba(79, 172, 254, 0.4);
+}
+
